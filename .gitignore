@@ -1,0 +1,3 @@
+# Gotowy .exe trafia do Releases, nie do repo
+*.exe
+*.pdb
